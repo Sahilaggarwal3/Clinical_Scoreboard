@@ -1,0 +1,1472 @@
+{
+  "metadata": {
+    "Total Revenue - All Services": {
+      "focus": "Financial",
+      "source": "EMR",
+      "role": "J"
+    },
+    "Total Product Revenue - All Services": {
+      "focus": "Financial",
+      "source": "EMR",
+      "role": "J"
+    },
+    "Theraguns Sold (#)": {
+      "focus": "Financial",
+      "source": "EMR",
+      "role": "J"
+    },
+    "Pillows": {
+      "focus": "Financial",
+      "source": "EMR",
+      "role": "J"
+    },
+    "Custom Knee Brace": {
+      "focus": "Financial",
+      "source": "EMR",
+      "role": "J"
+    },
+    "Orthotics": {
+      "focus": "Financial",
+      "source": "EMR",
+      "role": "J"
+    },
+    "Total Payments - All Services": {
+      "focus": "Collection",
+      "source": "EMR",
+      "role": "J"
+    },
+    "Revenue Collected (4 wk avg)": {
+      "focus": "Collection",
+      "source": "Ratio",
+      "role": "J"
+    },
+    "AR > 90 days": {
+      "focus": "Collection",
+      "source": "EMR",
+      "role": "J"
+    },
+    "Total AR": {
+      "focus": "Collection",
+      "source": "EMR",
+      "role": "J"
+    },
+    "Online Bookings Via Jane": {
+      "focus": "Bookings",
+      "source": "EMR",
+      "role": "J"
+    },
+    "Consult Requests": {
+      "focus": "Marketing",
+      "source": "Form"
+    },
+    "Consults turned Ax": {
+      "focus": "Marketing",
+      "source": "EMR"
+    },
+    "Total Ax - All Services": {
+      "focus": "Marketing",
+      "source": "EMR",
+      "role": "J"
+    },
+    "Ax 4 Week Avg": {
+      "focus": "Marketing",
+      "source": "GS",
+      "role": "J"
+    },
+    "# of Rx (Clinic Wide)": {
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J"
+    },
+    "CROSS REFERRAL AX (Total)": {
+      "focus": "Caseload",
+      "source": "NAR",
+      "role": "Nicole"
+    },
+    "Submitted": {
+      "focus": "Treatment Plan",
+      "source": "Jane",
+      "role": "J"
+    },
+    "Unsubmitted": {
+      "focus": "Treatment Plan",
+      "source": "Jane",
+      "role": "J"
+    },
+    "Cancelled Total Ax": {
+      "focus": "New Clients",
+      "source": "EMR",
+      "role": "J"
+    },
+    "Cancelled Ax (Online)": {
+      "focus": "Online",
+      "source": "EMR",
+      "role": "J "
+    },
+    "Cancelled Ax Online %": {
+      "focus": "Online",
+      "source": "EMR",
+      "role": "J"
+    },
+    "Cancelled Online Ax WINBACK": {
+      "focus": "Online",
+      "source": "EMR",
+      "role": "J"
+    },
+    "Cancellation %": {
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J"
+    },
+    "# of Fall Offs (Total)": {
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J"
+    },
+    "Fall Off % Called": {
+      "focus": "Caseload",
+      "source": "Tracker",
+      "role": "Nicole"
+    },
+    "FB Reviews": {
+      "focus": "Marketing",
+      "source": "Facebook",
+      "role": "J"
+    },
+    "Google Reviews": {
+      "focus": "Marketing",
+      "source": "Google",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE Total Calls (5530)": {
+      "focus": "Phone",
+      "source": "CallHero",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE Missed Calls": {
+      "focus": "Phone",
+      "source": "CallHero",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE Answer Rate": {
+      "focus": "Answer",
+      "source": "CallHero",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE Booking Rate": {
+      "focus": "Book",
+      "source": "CallHero",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE NBO": {
+      "focus": "Phone",
+      "source": "CallHero",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE DNB": {
+      "focus": "Phone",
+      "source": "CallHero",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE Winback (Ax Only)": {
+      "focus": "Phone",
+      "source": "CallHero",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE NAR Collected at Ax": {
+      "focus": "Tx Plan",
+      "source": "NAR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE NAR % Collected at Ax": {
+      "focus": "Tx Plan",
+      "source": "Formula",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE Average Prescribed": {
+      "focus": "Tx Plan",
+      "source": "NAR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE Booked:Prescribed % (Total)": {
+      "focus": "Tx Plan",
+      "source": "Formula",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE # of Tx Plan Given": {
+      "focus": "Tx Plan",
+      "source": "NAR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE % Tx Plan Used": {
+      "focus": "Tx Plan",
+      "source": "NAR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE NPS Collected at Ax": {
+      "focus": "Satisfaction",
+      "source": "NPS ",
+      "role": "BETH"
+    },
+    "PHONE PERFORMANCE NPS % Collected at Ax": {
+      "focus": "Satisfaction",
+      "source": "Formula",
+      "role": "BETH"
+    },
+    "PHONE PERFORMANCE Follow-up won": {
+      "focus": "Rapport",
+      "source": "Tracker",
+      "role": "BETH"
+    },
+    "PHONE PERFORMANCE Dropped Clients won": {
+      "focus": "Commitment",
+      "source": "Tracker",
+      "role": "BETH"
+    },
+    "PHONE PERFORMANCE Total Patient Database": {
+      "focus": "Beth"
+    },
+    "PHONE PERFORMANCE Total Active Patients": {
+      "focus": "Paula"
+    },
+    "PHONE PERFORMANCE Calls made by Other Clinicians": {
+      "focus": "Tracy"
+    },
+    "PHONE PERFORMANCE Discovery Booked": {
+      "focus": "Tracy"
+    },
+    "PHONE PERFORMANCE MD faxees sent": {
+      "focus": "Tracy"
+    },
+    "PHONE PERFORMANCE MD's called": {
+      "focus": "Paula"
+    },
+    "PHONE PERFORMANCE Emails Sent": {
+      "focus": "Paula"
+    },
+    "PHONE PERFORMANCE Open Rate": {
+      "focus": "Paula"
+    },
+    "PHONE PERFORMANCE Email Responses": {
+      "focus": "Paula"
+    },
+    "PHONE PERFORMANCE Beth Outgoing Calls": {
+      "focus": "Beth",
+      "source": "OBJECTIONS"
+    },
+    "PHONE PERFORMANCE Beth incoming Calls": {
+      "focus": "Beth  ",
+      "source": "HOOKS",
+      "role": "DISOVERY calls "
+    },
+    "PHONE PERFORMANCE Total Calls": {
+      "focus": "Beth"
+    },
+    "PHONE PERFORMANCE Discovery Call Booked": {
+      "focus": "Beth"
+    },
+    "PHONE PERFORMANCE Discovery Call Delivered": {
+      "focus": "Tracy+Paula"
+    },
+    "PHONE PERFORMANCE Paid Virtual Delivered": {
+      "focus": "Paula",
+      "role": "innocare"
+    },
+    "PHONE PERFORMANCE Virtual Revenue": {
+      "focus": "Beth"
+    },
+    "PHONE PERFORMANCE PT Total Revenue": {
+      "focus": "Financial",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE PT Ax": {
+      "focus": "Marketing",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE PT Tx": {
+      "focus": "Commitment",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE PT AHS Ax": {
+      "focus": "AHS",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE % of Total Ax (AHS)": {
+      "focus": "AHS",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE PT AHS Tx (Total)": {
+      "focus": "AHS",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE PT AHS Ax (Hip&Knee Class)": {
+      "focus": "AHS",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE PT AHS Tx (Hip&Knee Class)": {
+      "focus": "AHS",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE PVA (4 wk avg)": {
+      "focus": "Commitment",
+      "source": "Formula",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE PT Available appts": {
+      "focus": "Caseload",
+      "source": "Estimate",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE PT Total Available Hours (Total)": {
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE PT Total Available Hours (PT only)": {
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE PT Total BOOKED hours": {
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE PT Arrived appts": {
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE Utilization (With Kines)": {
+      "focus": "Caseload",
+      "source": "Formula",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE Utilization (Without Kines)": {
+      "focus": "Caseload",
+      "source": "Formula",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE RMT Total Revenue": {
+      "focus": "Financial",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE RMT Ax": {
+      "focus": "Marketing",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE RMT Tx": {
+      "focus": "Commitment",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE PVA (4 wk avg).1": {
+      "focus": "Commitment",
+      "source": "Formula",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE RMT Available slots": {
+      "focus": "Commitment",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE RMT Hours Available": {
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE RMT BOOKED hours": {
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE RMT Arrived slots": {
+      "focus": "Commitment",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE Utilization": {
+      "focus": "Caseload",
+      "source": "Formula",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE CHIRO Total Revenue": {
+      "focus": "Financial",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE CHIRO Ax": {
+      "focus": "Marketing",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE CHIRO Tx": {
+      "focus": "Commitment",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE PVA (4 wk avg).2": {
+      "focus": "Commitment",
+      "source": "Formula",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE CHIRO Available slots": {
+      "focus": "Commitment",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE Chiro Hours Available": {
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE Chiro BOOKED hours": {
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE CHIRO Arrived slots": {
+      "focus": "Commitment",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE Utilization.1": {
+      "focus": "Caseload",
+      "source": "Formula",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE Pelvic Health Total Revenue": {
+      "focus": "Financial",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE Pelvic Health Ax": {
+      "focus": "Marketing",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE Pelvic Health Tx": {
+      "focus": "Commitment",
+      "source": "EMR",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE PVA (4 wk avg).3": {
+      "focus": "Commitment",
+      "source": "Formula",
+      "role": "J"
+    },
+    "PHONE PERFORMANCE Pelvic Health Available slots": {
+      "focus": "Commitment",
+      "source": "EMR"
+    },
+    "PHONE PERFORMANCE Pelvic Health Arrived slots": {
+      "focus": "Commitment",
+      "source": "EMR"
+    },
+    "PHONE PERFORMANCE Utilization.4": {
+      "focus": "Caseload",
+      "source": "Formula"
+    },
+    "PHONE PERFORMANCE Shockwave Alone": {
+      "source": "EMR",
+      "role": " "
+    },
+    "PHONE PERFORMANCE Shockwave + PT": {
+      "source": "EMR",
+      "role": " "
+    },
+    "PHONE PERFORMANCE Total Shockwave Revenue": {
+      "source": "EMR"
+    },
+    "PHONE PERFORMANCE PVA AVERAGE": {
+      "role": " "
+    }
+  },
+  "data": [
+    {
+      "date": "1970-01-01",
+      "metric": "Total Revenue - All Services",
+      "value": "`"
+    },
+    {
+      "date": "1970-01-01",
+      "metric": "PHONE PERFORMANCE NAR % Collected at Ax",
+      "value": "100% Target"
+    },
+    {
+      "date": "1970-01-01",
+      "metric": "PHONE PERFORMANCE Booked:Prescribed % (Total)",
+      "value": "Target = 75%"
+    },
+    {
+      "date": "1970-01-01",
+      "metric": "PHONE PERFORMANCE % Tx Plan Used",
+      "value": "Target = 80%"
+    },
+    {
+      "date": "1970-01-01",
+      "metric": "PHONE PERFORMANCE PT Ax",
+      "value": "Formula"
+    },
+    {
+      "date": "1970-01-01",
+      "metric": "PHONE PERFORMANCE PT Tx",
+      "value": 426
+    },
+    {
+      "date": "1970-01-01",
+      "metric": "PHONE PERFORMANCE PVA (4 wk avg)",
+      "value": 213
+    },
+    {
+      "date": "1970-01-01",
+      "metric": "PHONE PERFORMANCE PT Available appts",
+      "value": "Single (2/hr) Team (4/hr )"
+    },
+    {
+      "date": "1970-01-01",
+      "metric": "PHONE PERFORMANCE PT Arrived appts",
+      "value": " "
+    },
+    {
+      "date": "1970-01-01",
+      "metric": "PHONE PERFORMANCE Utilization (With Kines)",
+      "value": "Target = 60%"
+    },
+    {
+      "date": "1970-01-01",
+      "metric": "PHONE PERFORMANCE RMT Ax",
+      "value": 3062.5
+    },
+    {
+      "date": "1970-01-01",
+      "metric": "PHONE PERFORMANCE RMT Hours Available",
+      "value": "Total Available = 32"
+    },
+    {
+      "date": "1970-01-01",
+      "metric": "PHONE PERFORMANCE Chiro Hours Available",
+      "value": "Total Available = 34"
+    },
+    {
+      "date": "1970-01-01",
+      "metric": "PHONE PERFORMANCE Pelvic Health Ax",
+      "value": "Target = 1"
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "Total Revenue - All Services",
+      "value": 40454.28
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "Total Payments - All Services",
+      "value": 48464.61
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "Revenue Collected (4 wk avg)",
+      "value": 1.00441053
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "AR > 90 days",
+      "value": 0
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "Total AR",
+      "value": 56578.43
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "Online Bookings Via Jane",
+      "value": 36
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "Total Ax - All Services",
+      "value": 42
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "Ax 4 Week Avg",
+      "value": 50.66666667
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "# of Rx (Clinic Wide)",
+      "value": 377
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "Clinic PVA",
+      "value": 7.440789474
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "CROSS REFERRAL AX (Total)_1",
+      "value": 498.0
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "Submitted",
+      "value": 498
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "Unsubmitted",
+      "value": 100
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "Cancelled Total Ax",
+      "value": 14
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "Cancelled Ax (Online)",
+      "value": 0
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "Cancelled Ax Online %",
+      "value": 0
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "Cancellation %",
+      "value": 0.1707317073
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "Google Reviews",
+      "value": 1227
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "PHONE PERFORMANCE Total Calls (5530)",
+      "value": 255
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "PHONE PERFORMANCE Missed Calls",
+      "value": 17
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "PHONE PERFORMANCE Answer Rate",
+      "value": 0.93
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "PHONE PERFORMANCE Booking Rate",
+      "value": 0.69
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "PHONE PERFORMANCE NBO",
+      "value": 26
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "PHONE PERFORMANCE DNB",
+      "value": 8
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "PHONE PERFORMANCE Winback (Ax Only)",
+      "value": 0
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "PHONE PERFORMANCE NAR Collected at Ax",
+      "value": 39
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "PHONE PERFORMANCE NAR % Collected at Ax",
+      "value": 0.9285714286
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "PHONE PERFORMANCE Average Prescribed",
+      "value": "2.87"
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "PHONE PERFORMANCE Booked:Prescribed % (Total)",
+      "value": 0.5357142857
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "PHONE PERFORMANCE # of Tx Plan Given",
+      "value": 20
+    },
+    {
+      "date": "2026-02-16",
+      "metric": "PHONE PERFORMANCE % Tx Plan Used",
+      "value": 0.4761904762
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "Total Revenue - All Services",
+      "value": 42360.64
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "Total Payments - All Services",
+      "value": 34022.04
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "Revenue Collected (4 wk avg)",
+      "value": 0.9083875359
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "AR > 90 days",
+      "value": 182
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "Total AR",
+      "value": 65386.72
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "Online Bookings Via Jane",
+      "value": 45
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "Total Ax - All Services",
+      "value": 54
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "Ax 4 Week Avg",
+      "value": 55
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "# of Rx (Clinic Wide)",
+      "value": 377
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "Clinic PVA",
+      "value": 6.854545455
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "Submitted",
+      "value": 669
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "Unsubmitted",
+      "value": 129
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "Cancelled Total Ax",
+      "value": 8
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "Cancelled Ax (Online)",
+      "value": 0
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "Cancelled Ax Online %",
+      "value": 0
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "Cancellation %",
+      "value": 0.1149897331
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "# of Fall Offs (Total)",
+      "value": 113
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "FB Reviews",
+      "value": 0
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "Google Reviews",
+      "value": 1224
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE Total Calls (5530)",
+      "value": 281
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE Missed Calls",
+      "value": 15
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE Answer Rate",
+      "value": 0.94
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE Booking Rate",
+      "value": 0.73
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE NBO",
+      "value": 26
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE DNB",
+      "value": 7
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE Winback (Ax Only)",
+      "value": 0
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE NAR Collected at Ax",
+      "value": 56
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE NAR % Collected at Ax",
+      "value": 1.037037037
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE Average Prescribed",
+      "value": "3.26"
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE Booked:Prescribed % (Total)",
+      "value": 0.5433526012
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE # of Tx Plan Given",
+      "value": 30
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE % Tx Plan Used",
+      "value": 0.5555555556
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE PT Total Revenue",
+      "value": 36099.38
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE PT Ax",
+      "value": 47
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE PT Tx",
+      "value": 319
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE PT AHS Ax",
+      "value": 10
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE % of Total Ax (AHS)",
+      "value": 0.2127659574
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE PT AHS Tx (Total)",
+      "value": 37
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE PT AHS Ax (Hip&Knee Class)",
+      "value": 5
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE PT AHS Tx (Hip&Knee Class)",
+      "value": 5
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE PVA (4 wk avg)",
+      "value": 6.434782609
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE PT Total Available Hours (Total)",
+      "value": 290.25
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE PT Total Available Hours (PT only)",
+      "value": 172.5
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE PT Total BOOKED hours",
+      "value": 166.75
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE PT Arrived appts",
+      "value": 382
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE Utilization (With Kines)",
+      "value": 0.5745047373
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE Utilization (Without Kines)",
+      "value": 0.9666666667
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE PT TP Given",
+      "value": 30.0
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE TP Utilization",
+      "value": 0.6382978723
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE RMT Total Revenue",
+      "value": 355
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE RMT Ax",
+      "value": 1
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE RMT Tx",
+      "value": 2
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE PVA (4 wk avg).1",
+      "value": 2.333333333
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE RMT Hours Available",
+      "value": 3.75
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE RMT BOOKED hours",
+      "value": 4
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE RMT Arrived slots",
+      "value": 3
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE Utilization",
+      "value": 1.066666667
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE RMT TP Given",
+      "value": 0.0
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE TP Utilization.2",
+      "value": 0.0
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE CHIRO Total Revenue",
+      "value": 4458.9
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE CHIRO Ax",
+      "value": 4
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE CHIRO Tx",
+      "value": 48
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE PVA (4 wk avg).2",
+      "value": 10.2
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE Chiro Hours Available",
+      "value": 28.25
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE Chiro BOOKED hours",
+      "value": 25.25
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE CHIRO Arrived slots",
+      "value": 55
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE Utilization.1",
+      "value": 0.8938053097
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE CHIRO TP Given",
+      "value": 0.0
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE TP Utilization.4",
+      "value": 0.0
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE Pelvic Health Total Revenue",
+      "value": 2355
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE Pelvic Health Ax",
+      "value": 2
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE Pelvic Health Tx",
+      "value": 17
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE PVA (4 wk avg).3",
+      "value": 1.5
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE True PVA Average",
+      "value": 6.522522523
+    },
+    {
+      "date": "2026-02-09",
+      "metric": "PHONE PERFORMANCE Utilization.2",
+      "value": 0.8449922379
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "Total Revenue - All Services",
+      "value": 39202.17
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "Total Payments - All Services",
+      "value": 40068.6
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "Revenue Collected (4 wk avg)",
+      "value": 1.022101583
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "AR > 90 days",
+      "value": 60
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "Total AR",
+      "value": 57239.65
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "Online Bookings Via Jane",
+      "value": 43
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "Total Ax - All Services",
+      "value": 56
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "Ax 4 Week Avg",
+      "value": 56
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "# of Rx (Clinic Wide)",
+      "value": 340
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "Clinic PVA",
+      "value": 6.071428571
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "Submitted",
+      "value": 599
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "Unsubmitted",
+      "value": 44
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "Cancelled Total Ax",
+      "value": 9
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "Cancelled Ax (Online)",
+      "value": 0
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "Cancelled Ax Online %",
+      "value": 0
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "Cancellation %",
+      "value": 0.1236203091
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "# of Fall Offs (Total)",
+      "value": 103
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "FB Reviews",
+      "value": 0
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "Google Reviews",
+      "value": 1217
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE Total Calls (5530)",
+      "value": 282
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE Missed Calls",
+      "value": 16
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE Answer Rate",
+      "value": 0.94
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE Booking Rate",
+      "value": 0.78
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE NBO",
+      "value": 33
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE DNB",
+      "value": 7
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE Winback (Ax Only)",
+      "value": 2
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE NAR Collected at Ax",
+      "value": 56
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE NAR % Collected at Ax",
+      "value": 1
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE Average Prescribed",
+      "value": "3.35"
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE Booked:Prescribed % (Total)",
+      "value": 0.5303867403
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE # of Tx Plan Given",
+      "value": 38
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE % Tx Plan Used",
+      "value": 0.6785714286
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE PT Total Revenue",
+      "value": 30394
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE PT Ax",
+      "value": 45
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE PT Tx",
+      "value": 273
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE PT AHS Ax",
+      "value": 11
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE % of Total Ax (AHS)",
+      "value": 0.2444444444
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE PT AHS Tx (Total)",
+      "value": 37
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE PT AHS Ax (Hip&Knee Class)",
+      "value": 2
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE PT AHS Tx (Hip&Knee Class)",
+      "value": 6
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE PVA (4 wk avg)",
+      "value": 6.066666667
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE PT Total Available Hours (Total)",
+      "value": 273.5
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE PT Total Available Hours (PT only)",
+      "value": 139.25
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE PT Total BOOKED hours",
+      "value": 138
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE PT Arrived appts",
+      "value": 329
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE Utilization (With Kines)",
+      "value": 0.5045703839
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE Utilization (Without Kines)",
+      "value": 0.9910233393
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE PT TP Given",
+      "value": 38.0
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE TP Utilization",
+      "value": 0.8444444444
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE RMT Total Revenue",
+      "value": 775.5
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE RMT Ax",
+      "value": 2
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE RMT Tx",
+      "value": 5
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE PVA (4 wk avg).1",
+      "value": 2.5
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE RMT Hours Available",
+      "value": 8
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE RMT BOOKED hours",
+      "value": 8.75
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE RMT Arrived slots",
+      "value": 7
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE Utilization",
+      "value": 1.09375
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE RMT TP Given",
+      "value": 0.0
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE TP Utilization.2",
+      "value": 0.0
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE CHIRO Total Revenue",
+      "value": 5649.9
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE CHIRO Ax",
+      "value": 6
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE CHIRO Tx",
+      "value": 54
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE PVA (4 wk avg).2",
+      "value": 9
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE Chiro Hours Available",
+      "value": 35.25
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE Chiro BOOKED hours",
+      "value": 30.75
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE CHIRO Arrived slots",
+      "value": 62
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE Utilization.1",
+      "value": 0.8723404255
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE CHIRO TP Given",
+      "value": 0.0
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE TP Utilization.4",
+      "value": 0.0
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE Pelvic Health Total Revenue",
+      "value": 1215
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE Pelvic Health Ax",
+      "value": 4
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE Pelvic Health Tx",
+      "value": 6
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE PVA (4 wk avg).3",
+      "value": "#REF!"
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE True PVA Average",
+      "value": 5.929824561
+    },
+    {
+      "date": "2026-02-02",
+      "metric": "PHONE PERFORMANCE Utilization.2",
+      "value": 0.8235536031
+    }
+  ]
+}
